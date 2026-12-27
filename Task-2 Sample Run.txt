@@ -1,8 +1,0 @@
-===== TEXT TOOLKIT =====
-Enter a sentence: My name is Shivang.
-
-===== RESULTS =====
-Reversed Text: .gnavihS si eman yM
-Palindrome: No, it is not a Palindrome
-Vowel Count: 5
-Longest Word: Shivang
