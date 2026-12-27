@@ -1,0 +1,99 @@
+===== TEXT TOOLKIT =====
+Enter a sentence: This is Shivang Shukla.
+
+===== MENU =====
+1. Analyze All
+2. Reverse Text
+3. Check Palindrome
+4. Count Vowels
+5. Find Longest Word
+6. Word Frequency
+7. Enter New Sentence
+0. Exit
+
+Enter your choice: 2
+Reversed Text: .alkuhS gnavihS si sihT
+
+===== MENU =====
+1. Analyze All
+2. Reverse Text
+3. Check Palindrome
+4. Count Vowels
+5. Find Longest Word
+6. Word Frequency
+7. Enter New Sentence
+0. Exit
+
+Enter your choice: 3
+Palindrome: No, it is not a Palindrome
+
+===== MENU =====
+1. Analyze All
+2. Reverse Text
+3. Check Palindrome
+4. Count Vowels
+5. Find Longest Word
+6. Word Frequency
+7. Enter New Sentence
+0. Exit
+
+Enter your choice: 4
+Vowel Count: 6
+
+===== MENU =====
+1. Analyze All
+2. Reverse Text
+3. Check Palindrome
+4. Count Vowels
+5. Find Longest Word
+6. Word Frequency
+7. Enter New Sentence
+0. Exit
+
+Enter your choice: 5
+Longest Word: Shivang
+
+===== MENU =====
+1. Analyze All
+2. Reverse Text
+3. Check Palindrome
+4. Count Vowels
+5. Find Longest Word
+6. Word Frequency
+7. Enter New Sentence
+0. Exit
+
+Enter your choice: 6
+Enter word to search: Shivang
+Word Frequency: 1
+
+===== MENU =====
+1. Analyze All
+2. Reverse Text
+3. Check Palindrome
+4. Count Vowels
+5. Find Longest Word
+6. Word Frequency
+7. Enter New Sentence
+0. Exit
+
+Enter your choice: 1
+
+===== TEXT ANALYSIS RESULTS =====
+Reversed Text: .alkuhS gnavihS si sihT
+Palindrome: No, it is not a Palindrome
+Vowel Count: 6
+Longest Word: Shivang
+
+===== MENU =====
+1. Analyze All
+2. Reverse Text
+3. Check Palindrome
+4. Count Vowels
+5. Find Longest Word
+6. Word Frequency
+7. Enter New Sentence
+0. Exit
+
+Enter your choice: 0
+Thank you for using Text Toolkit!
