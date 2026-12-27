@@ -1,24 +1,31 @@
-# AscentLabs_Java_Task2
 # Text Toolkit – Java
 
-A simple Java-based console application that performs useful text operations on a user-provided sentence. The program analyzes the input and displays its reversed text, palindrome status, vowel count, and longest word.
+A menu-driven Java console application that performs different text-analysis operations on a user-provided sentence.
+
+The application provides four basic text tools and an additional word frequency feature, allowing users to analyze their text through a simple interactive menu.
 
 ## Features
 
-- **Reverse Text:** Reverses the entered sentence character by character.
-- **Palindrome Checker:** Checks whether the input is a palindrome after converting it to lowercase and removing special characters and spaces.
-- **Vowel Counter:** Counts the total number of vowels (a, e, i, o, u) in the input.
-- **Longest Word Finder:** Identifies the longest word in the sentence after removing punctuation.
+1. **Analyze All:** Displays all four main text-analysis results together.
+2. **Reverse Text:** Reverses the entered sentence using StringBuilder.
+3. **Palindrome Checker:** Checks whether the sentence is a palindrome, ignoring spaces, punctuation, and letter case.
+4. **Vowel Counter:** Counts the total number of vowels (a, e, i, o, u).
+5. **Longest Word Finder:** Finds the longest word in the sentence while ignoring punctuation.
+6. **Word Frequency:** Counts how many times a particular word appears in the sentence.
+7. **Update Sentence:** Allows users to enter a new sentence without restarting the application.
 
 ## Technologies Used
 
 - Java
 - Scanner Class
-- String Manipulation
+- String and StringBuilder
 - Loops and Conditional Statements
-- Methods and Arrays
+- Methods
+- String Manipulation
 
 ## How to Run
+
+**Prerequisites:** Java JDK installed on your system.
 
 1. Clone the repository:
 
@@ -48,12 +55,24 @@ A simple Java-based console application that performs useful text operations on 
 
 ```text
 ===== TEXT TOOLKIT =====
-Enter a sentence: Madam
+Enter a sentence: Madam, I'm Adam!
 
-===== RESULTS =====
-Reversed Text: madaM
+===== MENU =====
+1. Analyze All
+2. Reverse Text
+3. Check Palindrome
+4. Count Vowels
+5. Find Longest Word
+6. Word Frequency
+7. Enter New Sentence
+0. Exit
+
+Enter your choice: 1
+
+===== TEXT ANALYSIS RESULTS =====
+Reversed Text: !madA m'I ,madaM
 Palindrome: Yes, it is a Palindrome
-Vowel Count: 2
+Vowel Count: 5
 Longest Word: Madam
 ```
 
@@ -61,14 +80,21 @@ Longest Word: Madam
 
 Through this project, I practiced:
 
-- Working with Java Strings.
-- Implementing string reversal using loops.
-- Applying palindrome-checking logic.
-- Counting characters based on conditions.
-- Splitting sentences into words and finding the longest one.
-- Organizing code using separate methods.
+- Working with Java Strings and StringBuilder.
+- Implementing string reversal and palindrome logic.
+- Using loops and conditional statements.
+- Breaking a program into reusable methods.
+- Handling user input through a menu-driven interface.
+- Processing words while handling punctuation and different letter cases.
+
+## Future Improvements
+
+- Add title case conversion.
+- Display the frequency of every word in the sentence.
+- Support more advanced text statistics.
 
 ---
 
-**Project Type:** Console-Based Java Application  
-**Language:** Java
+**Project:** Text Toolkit  
+**Language:** Java  
+**Type:** Console-Based Application
